@@ -20,17 +20,17 @@
 
 **[R01: Challenge List](r01)**
 
-**[R02: UI](r02)**
+**[R02: Key Binding](r02)**
 
-**[R03: Key Binding](r03)**
+**[R03: Raw File & Document](r03)**
 
-**[R04: Raw File & Document](r04)**
+**[R04: Servant](r04)**
 
-**[R05: Servant](r05)**
+**[R05: Service Station](r05)**
 
-**[R06: Service Station](r06)**
+**[R06: Trash](r06)**
 
-**[R07: Trash](r07)**
+**[R07: UI](r07)**
 
 **Appendix**
 
