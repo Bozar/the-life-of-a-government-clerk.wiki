@@ -1,34 +1,40 @@
 **[Home](Home)**
 
-**[Tutorial 00: Change Setting](t00)**
+**Tutorial**
 
-**[Tutorial 01: Move Around](t01)**
+**[T00: Change Setting](t00)**
 
-**[Tutorial 02: Servant & Trash](t02)**
+**[T01: Move Around](t01)**
 
-**[Tutorial 03: Service Station](t03)**
+**[T02: Servant & Trash](t02)**
 
-**[Tutorial 04: Raw File](t04)**
+**[T03: Service Station](t03)**
 
-**[Tutorial 05: Office Room](t05)**
+**[T04: Raw File](t04)**
 
-**[Reference 00: Change Setting](r00)**
+**[T05: Office Room](t05)**
 
-**[Reference 01: Challenge List](r01)**
+**Reference Manual**
 
-**[Reference 02: UI](r02)**
+**[R00: Change Setting](r00)**
 
-**[Reference 03: Keybinding](r03)**
+**[R01: Challenge List](r01)**
 
-**[Reference 04: Raw File & Document](r04)**
+**[R02: UI](r02)**
 
-**[Reference 05: Servant](r05)**
+**[R03: Key Binding](r03)**
 
-**[Reference 06: Service Station](r06)**
+**[R04: Raw File & Document](r04)**
 
-**[Reference 07: Trash](r07)**
+**[R05: Servant](r05)**
 
-**[Appendix A: Help Mode](aa)**
+**[R06: Service Station](r06)**
 
-**[Appendix B: Warning Message](ab)**
+**[R07: Trash](r07)**
+
+**Appendix**
+
+**[AA: Help Mode](aa)**
+
+**[AB: Warning Message](ab)**
 
