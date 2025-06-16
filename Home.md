@@ -60,12 +60,11 @@ Dev blog:
 * Task 4: Interact with Raw File Nodes.
 * Task 5: Enter office room.
 * Reference 0: Change Setting
-* Reference 1: Challenge List
-* Reference 2: Game Mode, Game Menu & UI
-* Reference 4: Raw File & Document
-* Reference 5: Servant
-* Reference 6: Service Station
-* Reference 7: Trash
+* Reference 3: Raw File & Document
+* Reference 4: Servant
+* Reference 5: Service Station
+* Reference 6: Trash
+* Reference 7: UI
 * Help Mode
 * Warn
 * Dev blog (last part)
