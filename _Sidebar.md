@@ -2,7 +2,7 @@
 
 **Tutorial**
 
-**[T00: Change Setting](t00)**
+**[T00: Introduction](t00)**
 
 **[T01: Move Around](t01)**
 

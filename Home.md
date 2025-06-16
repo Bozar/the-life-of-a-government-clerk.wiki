@@ -11,19 +11,19 @@
 
 ## Tutorial
 
-* Task 0: Change setting.
-* Task 1: Move around.
+* Task 0: Introduction
+* Task 1: Move Around
 	* UI: Turn, $>
 	* Warning message
 	* Add trash
 	* Lose the game
 	* Load amount, Examine Mode
-* Task 2: Interact with Servant & Trash.
-* Task 3: Interact with Service Stations.
-* Task 4: Interact with Raw File Nodes.
+* Task 2: Interact with Servant & Trash
+* Task 3: Interact with Service Stations
+* Task 4: Interact with Raw File Nodes
 	* Load file, load amount.
 	* Cooldown, progress bar.
-* Task 5: Enter office room.
+* Task 5: Enter Office Room
 	* Deliver the first Document with 3 Carts.
 
 ## Reference Manual
@@ -53,8 +53,6 @@ Dev blog:
 
 ## SCRATCH
 
-* Task 0: Change setting.
-* Task 1: Move around.
 * Task 2: Interact with Servant & Trash.
 * Task 3: Interact with Service Stations.
 * Task 4: Interact with Raw File Nodes.
