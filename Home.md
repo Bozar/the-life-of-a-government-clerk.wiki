@@ -53,10 +53,9 @@ Dev blog:
 
 ## SCRATCH
 
-* Task 2: Interact with Servant & Trash.
-* Task 3: Interact with Service Stations.
-* Task 4: Interact with Raw File Nodes.
-* Task 5: Enter office room.
+* Task 3: Interact with Service Stations
+* Task 4: Interact with Raw File Nodes
+* Task 5: Enter office room
 * Reference 0: Change Setting
 * Reference 3: Raw File & Document
 * Reference 4: Servant
