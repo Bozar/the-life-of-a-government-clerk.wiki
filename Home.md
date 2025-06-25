@@ -19,12 +19,12 @@
 	* Lose the game
 	* Load amount, Examine Mode
 * Task 2: Interact with Servant & Trash
-* Task 3: Interact with Service Stations
-* Task 4: Interact with Raw File Nodes
+* Task 3: Interact with Service Station
+* Task 4: Enter Office Room
+	* Deliver the first Document with 3 Carts.
+* Task 5: Interact with Raw File Nodes
 	* Load file, load amount.
 	* Cooldown, progress bar.
-* Task 5: Enter Office Room
-	* Deliver the first Document with 3 Carts.
 
 ## Reference Manual
 
@@ -54,8 +54,8 @@ Dev blog:
 ## SCRATCH
 
 * Task 3: Interact with Service Stations
-* Task 4: Interact with Raw File Nodes
-* Task 5: Enter office room
+* Task 4: Enter office room
+* Task 5: Interact with Raw File Nodes
 * Reference 0: Change Setting
 * Reference 3: Raw File & Document
 * Reference 4: Servant
