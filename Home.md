@@ -53,8 +53,6 @@ Dev blog:
 
 ## SCRATCH
 
-* Task 3: Interact with Service Stations
-* Task 4: Enter office room
 * Task 5: Interact with Raw File Nodes
 * Reference 0: Change Setting
 * Reference 3: Raw File & Document
