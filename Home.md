@@ -53,7 +53,6 @@ Dev blog:
 
 ## SCRATCH
 
-* Task 5: Interact with Raw File Nodes
 * Reference 0: Change Setting
 * Reference 3: Raw File & Document
 * Reference 4: Servant
