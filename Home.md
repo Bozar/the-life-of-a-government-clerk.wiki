@@ -53,7 +53,6 @@ Dev blog:
 
 ## SCRATCH
 
-* Reference 0: Change Setting
 * Reference 3: Raw File & Document
 * Reference 4: Servant
 * Reference 5: Service Station
