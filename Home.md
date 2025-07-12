@@ -35,7 +35,7 @@
 * R04: Servant
 * R05: Service Station
 * R06: Trash
-* R07: UI
+* R07: Sidebar
 
 ## Appendix
 
@@ -57,7 +57,6 @@ Dev blog:
 * Reference 4: Servant
 * Reference 5: Service Station
 * Reference 6: Trash
-* Reference 7: UI
 * Help Mode
 * Warn
 * Dev blog (last part)
