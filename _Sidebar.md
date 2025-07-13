@@ -22,15 +22,17 @@
 
 **[R02: Key Binding](r02)**
 
-**[R03: Raw File & Document](r03)**
+**[R03: Sidebar](r03)**
 
-**[R04: Servant](r04)**
+**[R04: Cart](r04)**
 
-**[R05: Service Station](r05)**
+**[R05: Raw File & Document](r05)**
 
-**[R06: Trash](r06)**
+**[R06: Servant](r06)**
 
-**[R07: UI](r07)**
+**[R07: Service Station](r07)**
+
+**[R08: Trash](r08)**
 
 **Appendix**
 

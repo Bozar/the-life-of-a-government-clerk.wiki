@@ -31,11 +31,12 @@
 * R00: Change Setting
 * R01: Challenge List
 * R02: Key Binding
-* R03: Raw File & Document
-* R04: Servant
-* R05: Service Station
-* R06: Trash
-* R07: Sidebar
+* R03: Sidebar
+* R04: PC & Cart
+* R05: Raw File & Document
+* R06: Servant
+* R07: Service Station
+* R08: Trash
 
 ## Appendix
 
@@ -53,10 +54,10 @@ Dev blog:
 
 ## SCRATCH
 
-* Reference 3: Raw File & Document
-* Reference 4: Servant
-* Reference 5: Service Station
-* Reference 6: Trash
+* R05: Raw File & Document
+* R06: Servant
+* R07: Service Station
+* R08: Trash
 * Help Mode
 * Warn
 * Dev blog (last part)
