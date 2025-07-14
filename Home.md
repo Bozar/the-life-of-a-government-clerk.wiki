@@ -54,7 +54,6 @@ Dev blog:
 
 ## SCRATCH
 
-* R05: Raw File & Document
 * R06: Servant
 * R07: Service Station
 * R08: Trash
