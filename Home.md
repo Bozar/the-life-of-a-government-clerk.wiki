@@ -53,8 +53,5 @@ Dev blog:
 
 ## SCRATCH
 
-* R07: Service Station
-* Help Mode
-* Warn
 * Dev blog (last part)
 
