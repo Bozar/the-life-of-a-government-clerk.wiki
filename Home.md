@@ -34,9 +34,8 @@
 * R03: Sidebar
 * R04: PC & Cart
 * R05: Raw File & Document
-* R06: Servant
+* R06: Servant & Trash
 * R07: Service Station
-* R08: Trash
 
 ## Appendix
 
@@ -54,9 +53,7 @@ Dev blog:
 
 ## SCRATCH
 
-* R06: Servant
 * R07: Service Station
-* R08: Trash
 * Help Mode
 * Warn
 * Dev blog (last part)

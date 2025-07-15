@@ -28,11 +28,9 @@
 
 **[R05: Raw File & Document](r05)**
 
-**[R06: Servant](r06)**
+**[R06: Servant & Trash](r06)**
 
 **[R07: Service Station](r07)**
-
-**[R08: Trash](r08)**
 
 **Appendix**
 
