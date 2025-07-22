@@ -2,56 +2,37 @@
 
 ## Introduction
 
-* Story background
-* Win & lose
-* In-game help:
-	* Baby step: Keybinding, Help mode
-	* Cheatsheet: Warn
-* Wiki: tutorial & reference
+* Demo: https://youtu.be/2BueQnv5JgA
+* itch.io: https://bozar.itch.io/the-life-of-a-government-clerk
+* GitHub: https://github.com/Bozar/the-life-of-a-government-clerk
+* Wiki: https://github.com/Bozar/the-life-of-a-government-clerk/wiki
+
+**The Life of a Government Clerk** is a single player, turn-based, coffee break Roguelike game made with Godot engine. The game title comes from Chekhov's short story, **The Death of a Government Clerk**, while the core mechanics are inspired by Kafka's novel, **The Castle**, in which K witnessed two clerks delivering document by cart in a hotel.
+
+This game is similar to a truck simulator. Pull a line of Carts (from 3 Carts to as many as you can) and travel around the office zone. Deliver Raw Files and Documents to Clerks and Officers. You only need to send 4 Documents to beat the game. However, care must be taken to keep the file supply chain running. Besides, every time you move, your Carts collect Trash automatically. You lose the game if all the Carts are fully loaded with Trash. Use your wit and in-game help from Servants and Service Stations to finish the job. More Challenges await if you are an experienced Clerk.
 
 ## Tutorial
 
-* Task 0: Introduction
-* Task 1: Move Around
-	* UI: Turn, $>
-	* Warning message
-	* Add trash
-	* Lose the game
-	* Load amount, Examine Mode
-* Task 2: Interact with Servant & Trash
-* Task 3: Interact with Service Station
-* Task 4: Enter Office Room
-	* Deliver the first Document with 3 Carts.
-* Task 5: Interact with Raw File Nodes
-	* Load file, load amount.
-	* Cooldown, progress bar.
+* [T00: Introduction](t00)
+* [T01: Move Around](t01)
+* [T02: Interact with Servant & Trash](t02)
+* [T03: Interact with Service Station](t03)
+* [T04: Enter Office Room](t04)
+* [T05: Interact with Raw File Nodes](t05)
 
 ## Reference Manual
 
-* R00: Change Setting
-* R01: Challenge List
-* R02: Key Binding
-* R03: Sidebar
-* R04: PC & Cart
-* R05: Raw File & Document
-* R06: Servant & Trash
-* R07: Service Station
+* [R00: Change Setting](r00)
+* [R01: Challenge List](r01)
+* [R02: Key Binding](r02)
+* [R03: Sidebar](r03)
+* [R04: PC & Cart](r04)
+* [R05: Raw File & Document](r05)
+* [R06: Servant & Trash](r06)
+* [R07: Service Station](r07)
 
 ## Appendix
 
-* Help Mode
-* Warn
-* Dev blog (last part)
-
-Dev blog:
-
-* Improve user experience
-* Initial idea
-* How to read code
-* How to build it yourself
-* How to write code
-
-## SCRATCH
-
-* Dev blog (last part)
+* [AA: Help Mode](aa)
+* [AB: Warning Message](ab)
 
