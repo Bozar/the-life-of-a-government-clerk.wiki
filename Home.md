@@ -1,5 +1,9 @@
 # The Life of a Government Clerk
 
+## Quick Note
+
+[7/24/2025] Challenge `Bookhounds of London` is too hard. I'm redesigning the mechanics about how occupied Shelves affect the maximum number of Servants. This issue will be fixed in the next version `1.0.1`. Currently, you'd better not store a Raw File in a Shelf for too long.
+
 ## Introduction
 
 * Demo: https://youtu.be/2BueQnv5JgA
