@@ -1,9 +1,5 @@
 # The Life of a Government Clerk
 
-## Quick Note
-
-[7/24/2025] Challenge `Bookhounds of London` is too hard. I'm redesigning the mechanics about how occupied Shelves affect the maximum number of Servants. This issue will be fixed in the next version `1.0.1`. Currently, you'd better not store a Raw File in a Shelf for too long.
-
 ## Introduction
 
 * Demo: https://youtu.be/2BueQnv5JgA
@@ -11,7 +7,7 @@
 * GitHub: https://github.com/Bozar/the-life-of-a-government-clerk
 * Wiki: https://github.com/Bozar/the-life-of-a-government-clerk/wiki
 
-Download the latest version (`1.0.0`) from [itch.io](https://bozar.itch.io/the-life-of-a-government-clerk) or [GitHub](https://github.com/Bozar/the-life-of-a-government-clerk/releases).
+Download the latest version (`1.0.1`) from [itch.io](https://bozar.itch.io/the-life-of-a-government-clerk) or [GitHub](https://github.com/Bozar/the-life-of-a-government-clerk/releases).
 
 **The Life of a Government Clerk** is a single player, turn-based, coffee break Roguelike game made with Godot engine. The game title comes from Chekhov's short story, **The Death of a Government Clerk**, while the core mechanics are inspired by Kafka's novel, **The Castle**, in which K witnessed two clerks delivering document by cart in a hotel.
 
