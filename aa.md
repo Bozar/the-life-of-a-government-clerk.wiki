@@ -10,6 +10,10 @@ This is a Raw File Node that sends Atlases and receives Servants.
 
 This is a Bank where you can draw Cash from.
 
+### `3-BARNABAS`
+
+This is Barnabas, a special Servant.
+
 ### `3-BOOK`
 
 This is a Raw File Node that sends Books and receives Servants.
@@ -24,7 +28,7 @@ This is a Clerk who receives Raw Files and sends Documents.
 
 ### `3-CUP`
 
-This is a Raw File Node that sends Cups of tea and receives Servants.
+This is a Raw File Node that sends Cups of Tea and receives Servants.
 
 ### `3-DUMP`
 
@@ -41,6 +45,10 @@ This is an Empty Cart that can be picked up by you.
 ### `3-GARAGE`
 
 This is a Garage that provides you with 3 more Carts.
+
+### `3-KLAMM`
+
+This is a holding Phone Call from Klamm's Office.
 
 ### `3-OFFICER`
 
@@ -78,7 +86,7 @@ This is a Book on a Desk.
 
 ### `2-CUP`
 
-This is a Cup of tea on a Desk.
+This is a Cup of Tea on a Desk.
 
 ### `2-E_BOOK`
 

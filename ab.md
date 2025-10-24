@@ -4,9 +4,21 @@
 
 You are interacting with Garage to add 3 more Carts, after which you will lose the challenge **BABA IS PUSH**.
 
+## `BACKWARD`
+
+You are trying to push Carts and go backward.
+
 ## `BOOK`
 
 You are unloading a Book to a Clerk, after which you will lose the challenge **TLDR**.
+
+## `CART_3`
+
+You are interacting with Cleaning Station, after which your will have only 3 Carts left and lose the challenge **KEKE IS PICK**.
+
+## `CART_6`
+
+You are interacting with Cleaning Station and have more than 6 Carts, after which your will have 4 to 6 Carts left and cannot load an Encyclopedia from a Raw File Node.
 
 ## `CASH`
 
@@ -16,13 +28,13 @@ You are interacting with Cleaning Station or Garage, after which your Cash will 
 
 You are interacting with a Clerk/Officer to load/unload a Document. Your overall load amount could be too high, so you may lose the Document during delivery. Or, there might be more than 1 unanswered Phone Calls, so you will get $2 instead of $3 after unloading the Document.
 
+## `KLAMM`
+
+You are going to answer a Phone Call from Klamm's Office. After doing so, both Officers will become inactive until a Cup of Tea is sent here.
+
 ## `LOAD`
 
 You are interacting with a Raw File Node. Your overall load amount is too high, so you may lose the Raw File during delivery.
-
-## `LOSE_CART`
-
-You are interacting with Cleaning Station, after which your will have only 3 Carts left and lose the challenge **KEKE IS PICK**.
 
 ## `PUSH`
 
